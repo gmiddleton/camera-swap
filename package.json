@@ -4,7 +4,10 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "build": "npm run package && npm run images",
+    "package": "mkdir -p dist && rm -f dist/camera-swap.zip && cd extension && zip -qrX ../dist/camera-swap.zip . -x '.*' -x '*/.*'",
+    "images": "node store/images.js"
   },
   "devDependencies": {
     "playwright": "^1.66.1"

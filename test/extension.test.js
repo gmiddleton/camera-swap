@@ -247,6 +247,17 @@ describe('with coloured cameras', () => {
     await until(colour, 'red');
   });
 
+  test('the popup says so when no sharing camera is chosen', async () => {
+    await start();
+    const { popup } = browser;
+    const shown = () => popup.locator('#choose').isVisible();
+    await until(shown, false);
+    await save(popup, { sharingCamera: '' });
+    await until(shown, true);
+    await save(popup, { enabled: false });
+    await until(shown, false);
+  });
+
   test('the popup lists cameras and saves the choice', async () => {
     await start();
     const { popup } = browser;

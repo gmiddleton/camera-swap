@@ -41,12 +41,28 @@ npm test
 
 The tests run the extension in Chromium on a stand-in page with simulated cameras. They don't join real Meet or Slack calls.
 
+## Build
+
+```bash
+npm run build
+```
+
+This makes everything to upload to the Chrome Web Store, in `dist/`:
+
+- `camera-swap.zip`: the extension
+- `screenshot.png` and `promo.png`: the listing images
+
+GitHub builds the same files on every push. Download them from the **Artifacts** section of the run.
+
+Raise `version` in `extension/manifest.json` before each upload. The text for the listing is in `store/listing.md`, and the privacy policy is in `store/privacy-policy.html`.
+
 ## Files
 
 - `extension/inject.js`: runs in the meeting page. Supplies the camera and watches for screen sharing.
 - `extension/bridge.js`: passes settings between the page and the extension.
 - `extension/popup.html`, `extension/popup.js`: the settings popup.
 - `extension/icons/`: the icon at each size Chrome uses, rendered from the drawings in `design/`.
+- `store/`: the text for the Chrome Web Store listing, the privacy policy, and the script that draws the images.
 - `test/`: the tests and simulated cameras.
 
 ## License

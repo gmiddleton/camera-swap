@@ -9,11 +9,13 @@
       label { display: block; margin-bottom: 12px; }
       select { display: block; width: 100%; margin-top: 4px; padding: 4px; font: inherit; }
       p { margin: 0; opacity: 0.75; }
+      #choose { margin: -4px 0 12px; opacity: 1; font-weight: 600; }
     </style>
   </head>
   <body>
     <label><input type="checkbox" id="enabled" /> Switch cameras when I share my screen</label>
     <label>While sharing <select id="sharingCamera"></select></label>
+    <p id="choose" hidden>Pick a camera above. Until you do, nothing will switch.</p>
     <label>The rest of the time <select id="normalCamera"></select></label>
     <p id="hint" hidden>
       To list your cameras, open Google Meet or a Slack huddle in Chrome, turn your camera on,

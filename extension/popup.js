@@ -15,7 +15,9 @@ async function render() {
   byId('enabled').checked = saved.enabled;
   fill(byId('sharingCamera'), "Don't switch", saved.cameras, saved.sharingCamera);
   fill(byId('normalCamera'), 'Camera chosen in the meeting', saved.cameras, saved.normalCamera);
-  byId('hint').hidden = saved.cameras.length > 0;
+  const hasCameras = saved.cameras.length > 0;
+  byId('hint').hidden = hasCameras;
+  byId('choose').hidden = !(hasCameras && saved.enabled && !saved.sharingCamera);
 }
 
 byId('enabled').addEventListener('change', (event) => {
