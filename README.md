@@ -2,6 +2,8 @@
 
 A Chrome extension that switches to another camera while you share your screen in Google Meet or a Slack huddle, then switches back when you stop.
 
+<img src="docs/screenshot.png" width="720" alt="The camera-swap popup, with Desk camera chosen under While sharing and Camera chosen in the meeting under The rest of the time.">
+
 - Works in meetings opened in Chrome. It can't reach the Slack desktop app.
 - The meeting sees one continuous camera, so its own camera setting doesn't change.
 - The old camera stays on until the new one is ready, so there is no black gap. The camera not in use is turned off.
@@ -63,6 +65,7 @@ Raise `version` in `extension/manifest.json` before each upload. The text for th
 - `extension/popup.html`, `extension/popup.js`: the settings popup.
 - `extension/icons/`: the icon at each size Chrome uses, rendered from the drawings in `design/`.
 - `store/`: the text for the Chrome Web Store listing, the privacy policy, and the script that draws the images.
+- `docs/screenshot.png`: the picture at the top of this page, copied from `dist/` after `npm run build`.
 - `test/`: the tests and simulated cameras.
 
 ## License
