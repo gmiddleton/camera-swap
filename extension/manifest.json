@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "camera-swap",
+  "version": "0.1.0",
+  "description": "Switches to another camera while you share your screen in Google Meet or Slack huddles, then switches back.",
+  "minimum_chrome_version": "119",
+  "permissions": ["storage"],
+  "action": { "default_title": "camera-swap", "default_popup": "popup.html" },
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*", "https://app.slack.com/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true,
+      "match_origin_as_fallback": true
+    },
+    {
+      "matches": ["https://meet.google.com/*", "https://app.slack.com/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_origin_as_fallback": true
+    }
+  ]
+}
