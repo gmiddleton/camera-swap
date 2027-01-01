@@ -6,7 +6,7 @@ A Chrome extension that switches to another camera while you share your screen i
 - The meeting sees one continuous camera, so its own camera setting doesn't change.
 - The old camera stays on until the new one is ready, so there is no black gap. The camera not in use is turned off.
 - If the sharing camera is unplugged, it goes back to the normal one.
-- Nothing is recorded or sent anywhere. The extension saves only your choices and the names of your cameras, in Chrome on your computer.
+- Nothing is recorded or sent anywhere. The extension saves only your choices and the names of your cameras, in Chrome on your computer. See the [privacy policy](https://gmiddleton.github.io/camera-swap/).
 
 ## Install
 
@@ -54,7 +54,7 @@ This makes everything to upload to the Chrome Web Store, in `dist/`:
 
 GitHub builds the same files on every push. Download them from the **Artifacts** section of the run.
 
-Raise `version` in `extension/manifest.json` before each upload. The text for the listing is in `store/listing.md`, and the privacy policy is in `store/privacy-policy.html`.
+Raise `version` in `extension/manifest.json` before each upload. The text for the listing is in `store/listing.md`, and the [privacy policy](https://gmiddleton.github.io/camera-swap/) is in `store/privacy-policy.html`. GitHub Pages publishes the policy again whenever it changes on `main`.
 
 ## Files
 

@@ -1,0 +1,32 @@
+# Publishes the privacy policy, and nothing else, as the repo's web page.
+name: Privacy policy page
+
+on:
+  push:
+    branches: [main]
+    paths: [store/privacy-policy.html, .github/workflows/pages.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency: pages
+
+jobs:
+  deploy:
+    # Pages isn't available while the repo is private.
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: mkdir site && cp store/privacy-policy.html site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5

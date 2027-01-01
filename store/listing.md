@@ -22,7 +22,9 @@ Good to know:
 
 Private by design: your video is never recorded or sent to the developer. Your settings stay in Chrome on your computer. There are no accounts, ads or tracking.
 
-camera-swap is free. It is an independent project and is not affiliated with or endorsed by Google or Slack.
+camera-swap is free and open source: https://github.com/gmiddleton/camera-swap
+
+It is an independent project and is not affiliated with or endorsed by Google or Slack.
 
 **Category:** Tools
 
@@ -52,7 +54,7 @@ The extension has to run in the meeting page to supply the chosen camera and to 
 
 **Data usage:** The extension sends no data to the developer or to third parties. Camera video goes only to the meeting page that asked for it.
 
-**Privacy policy URL:** the public address where `store/privacy-policy.html` is hosted.
+**Privacy policy URL:** https://gmiddleton.github.io/camera-swap/
 
 ## Notes for the reviewer
 
