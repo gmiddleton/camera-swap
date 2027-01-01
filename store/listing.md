@@ -52,7 +52,7 @@ The extension has to run in the meeting page to supply the chosen camera and to 
 
 **Remote code:** No, I am not using remote code.
 
-**Data usage:** The extension sends no data to the developer or to third parties. Camera video goes only to the meeting page that asked for it.
+**Data usage:** Tick **Website content** only, because the extension handles camera video. Google asks for this [even when data stays on the user's computer](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq). Nothing is sent to the developer, and the video goes only to the meeting page that asked for it. Then tick the three statements below it.
 
 **Privacy policy URL:** https://gmiddleton.github.io/camera-swap/
 
