@@ -46,6 +46,7 @@ The tests run the extension in Chromium on a stand-in page with simulated camera
 - `extension/inject.js`: runs in the meeting page. Supplies the camera and watches for screen sharing.
 - `extension/bridge.js`: passes settings between the page and the extension.
 - `extension/popup.html`, `extension/popup.js`: the settings popup.
+- `extension/icons/`: the icon at each size Chrome uses, rendered from the drawings in `design/`.
 - `test/`: the tests and simulated cameras.
 
 ## License
