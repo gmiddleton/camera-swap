@@ -14,6 +14,10 @@ A Chrome extension that switches to another camera while you share your screen i
 
 Requires Chrome 119 or later.
 
+camera-swap is available on the [Chrome Web Store](https://chrome.google.com/webstore/detail/gamfcbjlaefmocfjmobedjcghdifjpoh). After you add it, reload any Meet or Slack tabs that were already open.
+
+To install it from source instead:
+
 1. Open `chrome://extensions` and turn on **Developer mode**.
 2. Click **Load unpacked** and choose the `extension` folder.
 3. Reload any Meet or Slack tabs that were already open.
